@@ -1,0 +1,38 @@
+# Зависимости и сборка
+node_modules/
+.next/
+out/
+coverage/
+.turbo/
+*.tsbuildinfo
+
+# Локальная база данных и состояние
+phyto-web/data/*.db
+phyto-web/data/*.db-journal
+phyto-web/data/*.db-wal
+phyto-web/_dbstate.txt
+
+# Переменные окружения
+.env
+.env.*
+!.env.example
+
+# Служебные каталоги платформы
+.acl-recovery/
+.osp/
+.dsh-office-*/
+
+# Временные файлы
+temp-shots/
+_*.txt
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Архивы и системный мусор
+*.zip
+Thumbs.db
+desktop.ini
+.DS_Store
