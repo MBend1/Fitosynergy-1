@@ -1,0 +1,480 @@
+* {
+    font-family: "Manrope", sans-serif;
+    font-weight: 400;
+}
+
+body {
+    margin: 0;
+    color: #fff;
+    background-image: url("/background/background-green-leaves-with-buds.jpg");
+    background-size: contain;
+}
+
+.site-header {
+    width: 100%;
+    background: #262626AD;
+    padding: 24px 0;
+}
+
+.header-container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.38rem;
+    font-weight: bold;
+}
+
+.logo {
+    transition: transform 0.5s ease;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-nav ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.main-nav a:hover {
+    opacity: 0.7;
+}
+
+section {
+    padding: 40px 20px;
+}
+
+.hero-header {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.developments {
+    background: #252525;
+}
+
+.title,
+.subtitle,
+.section-title,
+h2 {
+    text-align: center;
+}
+
+.title,
+.subtitle,
+.stat-card,
+.section-title {
+    border: 1px #f5f5f5 solid;
+    border-top: none;
+    border-bottom: none;
+}
+
+.title {
+    font-size: 2.75rem;
+    background: #262626AD;
+    padding: 0 10px;
+    margin: 0px;
+    width: 350px;
+    font-weight: 100;
+    align-self: center;
+}
+
+.subtitle {
+    background: #262626AD;
+    font-size: 1.38rem;
+    padding: 15px 50px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px 20px;
+    text-align: center;
+    min-width: 220px;
+    background: rgba(38, 38, 38, 0.7);
+}
+
+.stat-value {
+    font-size: 4rem;
+    margin: 0 0 20px 0;
+}
+
+.stat-title {
+    font-size: 1.38rem;
+}
+
+.section-title {
+    background: #262626e0;
+    padding: 15px;
+    font-size: 2rem;
+    margin: 100px 500px 0px 500px;
+    font-weight: 400;
+}
+
+.systems {
+    display: flex;
+    flex-direction: column;
+    background: #f5f5f5;
+    color: #111;
+    min-height: 100vh;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.search {
+    display: flex;
+    align-self: center;
+    width: 100%;
+    gap: 10px;
+}
+
+.filter {
+    width: 40%;
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 10px;
+}
+
+#filter,
+#search-button,
+.plant {
+    font-weight: 100;
+    padding: 10px 20px;
+    background: #252525;
+    border: 1px solid #f5f5f5;
+    transition: 0.3s ease;
+    color: #f5f5f5;
+    font-size: 1.38rem;
+    text-align: center;
+}
+
+#filter:hover,
+#search-button:hover {
+    background: #f5f5f5;
+    color: #252525;
+    border: 1px solid #252525;
+    transition: 0.3s ease;
+}
+
+#search {
+    height: 53px;
+    width: 60%;
+    text-decoration: none;
+    border: none;
+    padding: 20px;
+
+}
+
+.system-cards {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.system-card {
+    height: 300px;
+    width: 300px;
+    border-radius: 10px;
+    transition: transform 0.5s ease;
+}
+
+.system-card:hover {
+    transform: scale(1.1);
+}
+
+#system-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 200px);
+    gap: 50px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+#system-card {
+    height: 300px;
+    width: 300px;
+    border-radius: 10px;
+    transition: transform 0.5s ease;
+}
+
+#system-card:hover {
+    transform: scale(1.1);
+}
+
+
+#shadow {
+    background: rgba(0, 0, 0, 0.5);
+    width: 300px;
+    height: 300px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+#Database {
+    background: url(/index-image/33801.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 40% 60%;
+}
+
+#Bio-Database {
+    background: url(/index-image/high-angle-science-elements.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 40% 60%;
+}
+
+#Constructs {
+    background: url(/index-image/high-angle-plants-microscope.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 40% 60%;
+}
+
+#Products {
+    background: url(/index-image/top-view-brain-booster-pills-still-life.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+}
+
+.system-card a {
+    font-size: 2rem;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 200;
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    width: 100%;
+    color: #f5f5f5;
+
+}
+
+.product-card .system-card #shadow h3 {
+    font-size: 1.38rem;
+}
+
+#Mint-card {
+    align-self: center;
+    margin-top: 20px;
+    width: 200px;
+    height: 250px;
+    background: url("/index-image/35193c8b79d153ffde2dba6b2bec4705a6283e1e.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 40% 60%;
+
+}
+
+#Mint-card #shadow,
+#Mint-card-1 #shadow,
+#Mint-card-2 #shadow,
+#Mint-card-3 #shadow,
+#Mint-card-4 #shadow {
+    width: 200px;
+    height: 250px;
+}
+
+#Mint-card-1 {
+    align-self: center;
+    margin-top: 20px;
+    width: 200px;
+    height: 250px;
+    background: url("/index-image/Календула_лекарственная._.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 40% 60%;
+
+}
+
+#Mint-card-2 {
+    align-self: center;
+    margin-top: 20px;
+    width: 200px;
+    height: 250px;
+    background: url("/index-image/melissa-lekarstvennaya-sazhenczy-kupit.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 40% 60%;
+
+}
+
+#Mint-card-3 {
+    align-self: center;
+    margin-top: 20px;
+    width: 200px;
+    height: 250px;
+    background: url("/index-image/Иванчай.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 40% 60%;
+
+}
+
+#Mint-card-4 {
+    align-self: center;
+    margin-top: 20px;
+    width: 200px;
+    height: 250px;
+    background: url("/index-image/Чабрец.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 40% 60%;
+}
+
+#Mint-card-0 {
+    align-self: center;
+    margin: 0 0 30px 0;
+    width: 300px;
+    height: 300px;
+    background: url("/index-image/pngtree-vector-plus-icon-png-image_1030072.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: 40% 60%;
+
+}
+
+.add-plant {
+    justify-content: flex-end;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.38rem;
+    text-decoration: none;
+    color: #252525;
+    margin: 40px 0 60px 0;
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+    transition: transform 0.5s ease;
+
+}
+
+.add-plant:hover {
+    transform: scale(1.1);
+}
+
+.add-card {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    gap: 50px;
+
+}
+
+.add-plant p {
+    margin: 0;
+    padding: 0;
+}
+
+.add-plant i {
+    font-size: 4rem;
+    padding: 0 20px 40px 20px;
+    border: 1px solid #252525;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    margin: 0 0 10px;
+}
+
+.add-plant-overlay {
+    background: #fff;
+    box-shadow: 0px 0px 10px 5px rgba(25, 25, 25, 0.1);
+    border-radius: 10px;
+    width: 60%;
+    align-self: center;
+    padding: 20px;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 100px;
+    margin-bottom: 20px;
+}
+
+.system-cards-overlay {
+    background: #fff;
+    box-shadow: 0px 0px 10px 5px rgba(25, 25, 25, 0.1);
+    border-radius: 10px;
+    width: auto;
+    padding: 20px;
+    margin: 10px 200px;
+}
+
+.last-edit-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 0 10px 0;
+    padding: 0;
+    border: 1px solid #252525;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+}
+
+.last-edit-card h2 {
+    border: 1px solid #252525;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    margin: 0;
+    padding: 10px;
+}
+
+.system-card {
+    color: #f5f5f5;
+}
